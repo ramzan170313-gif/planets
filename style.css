@@ -1,0 +1,184 @@
+.sun{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(237, 155, 4);
+    border-radius: 50%;
+    box-shadow:  0px 0px 20px rgb(255, 153, 0);
+   
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.mercury{
+    border: 2px solid gray;
+    padding: 40px;
+    border-radius: 50%;
+    position: relative;
+      animation: spin linear 3s infinite;
+}
+.mercury>.ball{
+    width: 40px ;
+    height: 40px;
+    background-color: rgb(177, 177, 177);
+    position: absolute;
+    border-radius: 50%;
+    left: -20px;
+    top: 70px;
+
+}
+.venus{
+    border: 2px solid gray;
+    padding: 60px;
+    border-radius: 50%;
+    position: relative;
+      animation: spin1 linear 1s infinite;
+     
+}
+.venus>.ball{
+     width: 50px ;
+    height: 50px;
+    background-color: rgb(0, 179, 255);
+    position: absolute;
+    border-radius: 50%;
+    left: -20px;
+    top: 70px;
+}
+@keyframes spin{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+    @keyframes spin1{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-360deg);
+    }
+    }
+    @keyframes spin2{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+    }
+     @keyframes spin3{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-360deg);
+    }
+    }
+    @keyframes spin4{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+     @keyframes spin5{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-360deg);
+    }
+    }
+    @keyframes spin6{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.earts{
+     border: 2px solid gray;
+    padding: 70px;
+    border-radius: 50%;
+    position: relative;
+      animation: spin3 linear 3s infinite;
+}
+.earts>.ball{
+    width: 60px ;
+    height: 60px;
+    background-color: rgb(0, 132, 51);
+    position: absolute;
+    border-radius: 50%;
+    left: 10px;
+    bottom: 50px;
+}
+.mars{
+     border: 2px solid gray;
+    padding: 70px;
+    border-radius: 50%;
+    position: relative;
+      animation: spin4 linear 3s infinite;
+}
+.mars>.ball{
+     width: 55px ;
+    height: 55px;
+    background-color: rgb(131, 63, 8);
+    position: absolute;
+    border-radius: 50%;
+    left: 130px;
+    bottom: 0px;
+}
+.jupiter{
+    border: 2px solid gray;
+    padding: 80px;
+    border-radius: 50%;
+    position: relative;
+     animation: spin5 linear 4s infinite;
+}
+.jupiter>.ball{
+  width: 60px ;
+    height: 60px;
+    background-color: rgb(255, 170, 0);
+    position: absolute;
+    border-radius: 50%;
+    left: 190px;
+    bottom: 0px;
+}
+.saturn{
+    border: 2px solid gray;
+    padding: 80px;
+    border-radius: 50%;
+    position: relative;
+     animation: spin6 linear 3s infinite;
+}
+.saturn>.ball{
+    width: 70px ;
+    height: 70px;
+    background-color: rgb(203, 156, 2);
+    position: absolute;
+    border-radius: 50%;
+    left: 250px;
+    bottom: 0px;
+}
+.uranus{
+    border: 2px solid gray;
+    padding: 60px;
+    border-radius: 50%;
+    position: relative;
+     animation: spin6 linear 5s infinite;
+}
+.uranus>.ball{
+     width: 55px ;
+    height: 55px;
+    background-color: rgb(0, 255, 170);
+    position: absolute;
+    border-radius: 50%;
+    left: 300px;
+    bottom: 0px;
+}
